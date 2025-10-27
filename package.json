@@ -1,0 +1,13 @@
+{
+  "name": "todo-fullstack-js",
+  "version": "1.0.0",
+  "description": "Simple fullstack TodoList (Node/Express backend + static frontend). Saves to data.json.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
